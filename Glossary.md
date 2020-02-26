@@ -1,4 +1,3 @@
-#glossary
 
 **Asynchronous learning** – Communication exchanges occurring with elapsed time between two or more people. Examples are email, online discussion forums, message boards, blogs, podcasts, etc.
 
