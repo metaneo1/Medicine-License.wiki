@@ -1,8 +1,8 @@
 Software Requirements Specification
 for
-Tutoring website
+Medicine License website
 Version 1.0 approved
-Prepared by
+Prepared by Venera Kanybekova, Aidar Abakir, Meerim Bazarbaeva  
 
 
 Table of Contents  
