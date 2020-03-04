@@ -1,7 +1,7 @@
 Software Requirements Specification
 for
 Medicine License website
-Version 1.0 approved
+Version 1.0 approved  
 Prepared by Venera Kanybekova, Aidar Abakir, Meerim Bazarbaeva  
 
 
